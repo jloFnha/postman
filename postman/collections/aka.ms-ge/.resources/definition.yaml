@@ -1,0 +1,15 @@
+$kind: collection
+name: aka.ms/ge
+variables:
+  thisCol: ""
+auth:
+  type: oauth2
+  credentials:
+    clientId: "{{clientid}}"
+    accessTokenUrl: "{{AccesssTokenUrl}}"
+    authUrl: "{{authurl}}"
+    tokenName: jlMG
+    addTokenTo: header
+    clientSecret: "{{vault:ClientSecret}}"
+    scope: "{{scope}}"
+    redirect_uri: "{{callback}}"

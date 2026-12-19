@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{webapiurl}}/userqueries?$filter=startswith(name,'jlo')&$top=9&$select=name,description"
+method: GET
+headers:
+  Content-Type: application/json
+queryParams:
+  - key: $filter
+    value: startswith(name,'jlo')
+    disabled: false
+    description: ""
+  - key: $top
+    value: "9"
+    disabled: false
+    description: ""
+  - key: $select
+    value: name,description
+    disabled: false
+    description: ""
+body:
+  type: text
+  content: "{\r
+
+    \    name: \"123\",\r
+
+    \    telephone1: \"123\"\r
+
+    }"
+settings: {}
+order: 2000

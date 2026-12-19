@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{webapiurl}}/me/transitiveMemberOf/microsoft.graph.group?$count=true&$se\
+  lect=displayName"
+method: GET
+queryParams:
+  - key: $count
+    value: "true"
+  - key: $select
+    value: displayName
+  - key: $filter
+    value: displayName eq 'D365-UserAccess-PROD'
+    disabled: true
+order: 1121

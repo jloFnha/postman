@@ -1,0 +1,9 @@
+$kind: http-request
+name: EntityDefinitions
+url: "{{webapiurl}}EntityDefinitions(LogicalName=%27appmodule%27)"
+method: GET
+queryParams:
+  - key: $select
+    value: logicalname
+    disabled: true
+order: 3232

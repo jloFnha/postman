@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/api/data/v9.2/teams?$select=name&$filter=Microsoft.Dynamics.CRM.L\
+  astXDays(PropertyName=@p1,PropertyValue=@p2)&@p1='modifiedon'&@p2=12&$top=3"
+method: GET
+queryParams:
+  $select: name
+  $filter: Microsoft.Dynamics.CRM.LastXDays(PropertyName=@p1,PropertyValue=@p2)
+  "@p1": "'modifiedon'"
+  "@p2": "12"
+  $top: "3"
+settings: {}
+order: 1000

@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{webapiurl}}/users?$filter=startsWith(userPrincipalName,'SGE4644')&$top=2"
+method: GET
+headers:
+  $ConsistencyLevel: eventual
+queryParams:
+  - key: $select
+    value: mail
+    disabled: true
+    description: ""
+  - key: $filter
+    value: startsWith(userPrincipalName,'SGE4644')
+    disabled: false
+    description: ""
+  - key: $top
+    value: "2"
+    disabled: false
+    description: ""
+order: 1451

@@ -1,0 +1,59 @@
+$kind: http-request
+name: ?fetchXml
+url: |-
+  {{webapiurl}}systemusers?fetchXml=
+  <fetch xmlns:generator='MarkMpn.SQL4CDS'>
+    <entity name='systemuser'>
+      <attribute name='fullname' />
+      <attribute name='isdisabled' />
+      <attribute name='internalemailaddress' />
+      <attribute name='businessunitid' />
+      <attribute name='caltype' />
+      <attribute name='userlicensetype' />
+      <attribute name='accessmode' />
+      <attribute name='invitestatuscode' />
+      <attribute name='systemuserid' />
+      <attribute name='azureactivedirectoryobjectid' />
+      <attribute name='modifiedon' />
+      <attribute name='createdon' />
+      <filter>
+        <condition attribute='domainname' operator='in'>
+          <value>test01.voices@fnha.ca</value>
+          <value>test02.voices@fnha.ca</value>
+          <value>test03.voices@fnha.ca</value>
+          <value>test04.voices@fnha.ca</value>
+          <value>test05.voices@fnha.ca</value>
+        </condition>
+      </filter>
+    </entity>
+  </fetch>
+method: GET
+queryParams:
+  fetchXml: |-
+    
+    <fetch xmlns:generator='MarkMpn.SQL4CDS'>
+      <entity name='systemuser'>
+        <attribute name='fullname' />
+        <attribute name='isdisabled' />
+        <attribute name='internalemailaddress' />
+        <attribute name='businessunitid' />
+        <attribute name='caltype' />
+        <attribute name='userlicensetype' />
+        <attribute name='accessmode' />
+        <attribute name='invitestatuscode' />
+        <attribute name='systemuserid' />
+        <attribute name='azureactivedirectoryobjectid' />
+        <attribute name='modifiedon' />
+        <attribute name='createdon' />
+        <filter>
+          <condition attribute='domainname' operator='in'>
+            <value>test01.voices@fnha.ca</value>
+            <value>test02.voices@fnha.ca</value>
+            <value>test03.voices@fnha.ca</value>
+            <value>test04.voices@fnha.ca</value>
+            <value>test05.voices@fnha.ca</value>
+          </condition>
+        </filter>
+      </entity>
+    </fetch>
+order: 2000

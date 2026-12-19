@@ -1,0 +1,14 @@
+name: Globals
+values:
+  - key: CallBackUrl
+    value: ''
+    enabled: true
+  - key: TenantID
+    value: ''
+    enabled: true
+  - key: ClientID
+    value: ''
+    enabled: true
+  - key: AccesssTokenUrl
+    value: ''
+    enabled: true

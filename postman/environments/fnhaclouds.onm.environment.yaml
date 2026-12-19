@@ -1,0 +1,21 @@
+name: fnhaclouds.onm
+values:
+  - key: url
+    value: https://graph.microsoft.com/
+  - key: version
+    value: "1.0"
+  - key: webapiurl
+    value: "{{url}}/v{{version}}/"
+  - key: authurl
+    value: https://login.microsoftonline.com/common/oauth2/authorize?resource={{url}}
+  - key: scope
+    value: https://graph.microsoft.com/.default
+  - key: tenantid
+    value: af22f684-2c2e-4037-be28-48dc8fbe1177
+  - key: clientid
+    value: 461b3c4a-74b3-491a-9a23-6dcf5d17f9e3
+  - key: callback
+    value: https://oauth.pstmn.io/v1/browser-callback
+  - key: authtokenurl
+    value: https://login.microsoftonline.com/af22f684-2c2e-4037-be28-48dc8fbe1177/oauth2/v2.0/token
+color: 240

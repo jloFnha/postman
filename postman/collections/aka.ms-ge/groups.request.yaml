@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{webapiurl}}/groups?$top=6&$select=displayname&$count=true&$filter=startswith(displayName,'D365-UserAccess')"
+method: GET
+headers:
+  ConsistencyLevel: eventual
+queryParams:
+  $top: "6"
+  $select: displayname
+  $count: "true"
+  $filter: startswith(displayName,'D365-UserAccess')
+order: 2000

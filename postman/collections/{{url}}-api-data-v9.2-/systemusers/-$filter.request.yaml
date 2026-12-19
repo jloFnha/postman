@@ -1,0 +1,13 @@
+$kind: http-request
+name: ?$filter
+url: "{{webapiurl}}/systemusers?$top=3&$select=fullname,domainname,isdisabled&$filter=startswith(lastname,'Loh')&$count=true"
+method: GET
+headers:
+  ConsistencyLevel: Eventual
+queryParams:
+  $top: "3"
+  $select: fullname,domainname,isdisabled
+  $filter: startswith(lastname,'Loh')
+  $count: "true"
+settings: {}
+order: 1000

@@ -1,0 +1,181 @@
+$kind: http-request
+url: "{{ps_endpoint}}"
+method: POST
+headers:
+  Content-Type: text/xml; charset=UTF-8
+  SOAPAction: COMBO_CF_EDIT_REQUEST
+  Accept: text/xml
+body:
+  type: xml
+  content: "<?xml version=\"1.0\"?>\r
+
+    <COMBO_CF_EDIT_REQUEST>\r
+
+    \  <FieldTypes>\r
+
+    \    <COMBO_CF_MSG_H class=\"R\">\r
+
+    \      <BUSINESS_UNIT_GL type=\"CHAR\"/>\r
+
+    \      <LEDGER_GROUP type=\"CHAR\"/>\r
+
+    \      <ACCOUNTING_DT type=\"DATE\"/>\r
+
+    \      <COMBO_TRAN_SRC type=\"CHAR\"/>\r
+
+    \    </COMBO_CF_MSG_H>\r
+
+    \r
+
+    \    <COMBO_CF_MSG_D class=\"R\">\r
+
+    \      <SEQNO type=\"NUMBER\"/>\r
+
+    \      <COMBO_VALID_FLG type=\"CHAR\"/>\r
+
+    \      <ACCOUNTING_DT type=\"DATE\"/>\r
+
+    \      <ACCOUNT type=\"CHAR\"/>\r
+
+    \      <ALTACCT type=\"CHAR\"/>\r
+
+    \      <DEPTID type=\"CHAR\"/>\r
+
+    \      <OPERATING_UNIT type=\"CHAR\"/>\r
+
+    \      <PRODUCT type=\"CHAR\"/>\r
+
+    \      <FUND_CODE type=\"CHAR\"/>\r
+
+    \      <CLASS_FLD type=\"CHAR\"/>\r
+
+    \      <PROGRAM_CODE type=\"CHAR\"/>\r
+
+    \      <BUDGET_REF type=\"CHAR\"/>\r
+
+    \      <AFFILIATE type=\"CHAR\"/>\r
+
+    \      <AFFILIATE_INTRA1 type=\"CHAR\"/>\r
+
+    \      <AFFILIATE_INTRA2 type=\"CHAR\"/>\r
+
+    \      <CHARTFIELD1 type=\"CHAR\"/>\r
+
+    \      <CHARTFIELD2 type=\"CHAR\"/>\r
+
+    \      <CHARTFIELD3 type=\"CHAR\"/>\r
+
+    \      <BOOK_CODE type=\"CHAR\"/>\r
+
+    \      <BUDGET_PERIOD type=\"CHAR\"/>\r
+
+    \      <SCENARIO type=\"CHAR\"/>\r
+
+    \      <BUSINESS_UNIT_PC type=\"CHAR\"/>\r
+
+    \      <PROJECT_ID type=\"CHAR\"/>\r
+
+    \      <ACTIVITY_ID type=\"CHAR\"/>\r
+
+    \      <RESOURCE_TYPE type=\"CHAR\"/>\r
+
+    \      <ANALYSIS_TYPE type=\"CHAR\"/>\r
+
+    \      <RESOURCE_CATEGORY type=\"CHAR\"/>\r
+
+    \      <RESOURCE_SUB_CAT type=\"CHAR\"/>\r
+
+    \      <FOREIGN_CURRENCY type=\"CHAR\"/>\r
+
+    \      <STATISTICS_CODE type=\"CHAR\"/>\r
+
+    \    </COMBO_CF_MSG_D>\r
+
+    \r
+
+    \    <PSCAMA class=\"R\">\r
+
+    \      <LANGUAGE_CD type=\"CHAR\"/>\r
+
+    \      <AUDIT_ACTN type=\"CHAR\"/>\r
+
+    \      <BASE_LANGUAGE_CD type=\"CHAR\"/>\r
+
+    \      <MSG_SEQ_FLG type=\"CHAR\"/>\r
+
+    \      <PROCESS_INSTANCE type=\"NUMBER\"/>\r
+
+    \      <PUBLISH_RULE_ID type=\"CHAR\"/>\r
+
+    \      <MSGNODENAME type=\"CHAR\"/>\r
+
+    \    </PSCAMA>\r
+
+    \  </FieldTypes>\r
+
+    \r
+
+    \  <MsgData>\r
+
+    \    <Transaction>\r
+
+    \r
+
+    \      <COMBO_CF_MSG_H class=\"R\">\r
+
+    \        <BUSINESS_UNIT_GL/>\r
+
+    \        <LEDGER_GROUP/>\r
+
+    \        <ACCOUNTING_DT/>\r
+
+    \        <COMBO_TRAN_SRC/>\r
+
+    \      </COMBO_CF_MSG_H>\r
+
+    \r
+
+    \      <COMBO_CF_MSG_D class=\"R\">\r
+
+    \        <SEQNO>1</SEQNO>\r
+
+    \        <ACCOUNT>83003</ACCOUNT>\r
+
+    \        <DEPTID>200420</DEPTID>\r
+
+    \        <PROGRAM_CODE>98039</PROGRAM_CODE>\r
+
+    \        <CHARTFIELD1>105000</CHARTFIELD1>\r
+
+    \        <PROJECT_ID>10302</PROJECT_ID>\r
+
+    \      </COMBO_CF_MSG_D>\r
+
+    \r
+
+    \      <PSCAMA class=\"R\">\r
+
+    \        <LANGUAGE_CD IsChanged=\"Y\"/>\r
+
+    \        <AUDIT_ACTN/>\r
+
+    \        <BASE_LANGUAGE_CD IsChanged=\"Y\"/>\r
+
+    \        <MSG_SEQ_FLG/>\r
+
+    \        <PROCESS_INSTANCE>0</PROCESS_INSTANCE>\r
+
+    \        <PUBLISH_RULE_ID/>\r
+
+    \        <MSGNODENAME/>\r
+
+    \      </PSCAMA>\r
+
+    \r
+
+    \    </Transaction>\r
+
+    \  </MsgData>\r
+
+    </COMBO_CF_EDIT_REQUEST>"
+order: 1000

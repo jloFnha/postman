@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{webapiurl}}appmodules?$select=uniquename,appmoduleid"
+method: GET
+queryParams:
+  - key: $select
+    value: uniquename,appmoduleid
+    disabled: false
+    description: ""
+order: 4000

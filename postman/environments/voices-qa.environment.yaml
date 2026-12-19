@@ -1,0 +1,11 @@
+name: voices-qa
+values:
+  - key: url
+    value: 'https://voices-qa.api.crm3.dynamics.com'
+  - key: version
+    value: '9.2'
+  - key: webapiurl
+    value: '{{url}}/api/data/v{{version}}/'
+  - key: authurl
+    value: 'https://login.microsoftonline.com/common/oauth2/authorize?resource={{url}}'
+color: 300

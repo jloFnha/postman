@@ -1,0 +1,20 @@
+# Use this workspace to collaborate
+workspace:
+  id: ae16df37-a7de-478f-858d-b8433738f9c9
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/aka.ms-ge: 11922851-f7d92790-a301-4d84-b7f4-112a20407dee
+    ../postman/collections/-PSIGW-PeopleSoftListeningConnector: 11922851-ff270135-07cb-4258-9dcc-9bf848a5c665
+    ../postman/collections/{{url}}-api-data-v9.2-: 11922851-c862ba74-291d-4720-ac16-04969a6e2ab5
+  environments:
+    ../postman/environments/voices.crm3.environment.yaml: 11922851-46cd8b6d-eb29-4fcd-8d62-ef32f42d7564
+    ../postman/environments/fnhaclouds.onm.environment.yaml: 11922851-5d9024e0-1846-4e20-8fb7-0034d852d47f
+    ../postman/environments/voices-qa.environment.yaml: 11922851-a3a0121e-3b7d-45e1-86f6-d5c78cc138b4
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/
